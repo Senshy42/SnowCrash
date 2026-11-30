@@ -21,3 +21,11 @@ Rydom a trouvé le mot de passe !
 
 Dans les fichiers possédés par notre utilisateur, un fichier a attiré son attention car son nom était "memory-pressure" et notre binaire a justement un problème de mémoire.
 Un systemctl cat nous a montré le contenu du fichier, qui contenait le mot de passe. 
+
+**************************************************************************************
+
+Un fichier .service est une unité qui regroupe la configuration, les droits, l'environnement ou les commandes d'un service. Il est utilisé par systemd, qui est le gestionnaire de services Linux. 
+
+https://www.stephane-robert.info/docs/admin-serveurs/linux/exploiter/systemd/
+https://man.archlinux.org/man/systemd.1.fr
+
